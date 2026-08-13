@@ -1,0 +1,16 @@
+profiles:
+  generic_phone:
+    memory_mb: 6144
+    adaptation_memory_fraction: 0.70
+    target_local_step_ms: 1200
+    bandwidth_mbps: 20
+  generic_edge_board:
+    memory_mb: 8192
+    adaptation_memory_fraction: 0.78
+    target_local_step_ms: 800
+    bandwidth_mbps: 100
+  generic_laptop:
+    memory_mb: 16384
+    adaptation_memory_fraction: 0.82
+    target_local_step_ms: 500
+    bandwidth_mbps: 300
